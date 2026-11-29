@@ -26,3 +26,6 @@ fp-info-cache
 
 # Datasheets
 datasheets/
+
+# Simulation output
+*.ngspice
