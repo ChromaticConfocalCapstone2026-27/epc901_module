@@ -1,0 +1,116 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d62e16ef-656c-4cb2-b8d3-ee5901296198")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 106.68 59.69)
+		(size 20.32 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "49552db3-3418-4226-902d-39a7632915e5")
+		(property "Sheetname" "epc901_chip"
+			(at 106.68 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/epc901_chip.kicad_sch"
+			(at 106.68 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "epc901_board"
+				(path "/d62e16ef-656c-4cb2-b8d3-ee5901296198"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 59.69)
+		(size 21.59 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "74e26728-1a12-44f4-a034-b6e7658a69a2")
+		(property "Sheetname" "RPi Connector"
+			(at 27.94 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../shared/connector.kicad_sch"
+			(at 27.94 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 49.53 92.71 0)
+			(uuid "dd420bf8-42b9-474a-a7ed-20f844ba6b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "epc901_board"
+				(path "/d62e16ef-656c-4cb2-b8d3-ee5901296198"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

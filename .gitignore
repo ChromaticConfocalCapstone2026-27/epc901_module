@@ -1,0 +1,28 @@
+# Backups
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-backups/
+*~
+
+# Autosave / temp
+_autosave-*
+\#auto_saved_files\#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+
+# Lock files (KiCad 7+)
+~*.lck
+
+# Caches
+fp-info-cache
+
+# Per-user local settings (open sheets, layer visibility, etc.)
+*.kicad_prl
+
+# Datasheets
+datasheets/
