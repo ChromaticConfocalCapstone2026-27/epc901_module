@@ -1621,7 +1621,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -1642,7 +1641,7 @@
 			)
 		)
 		(property "Sheetfile" "../shared/connector.kicad_sch"
-			(at 91.44 124.4096 0)
+			(at 91.44 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

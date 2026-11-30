@@ -825,7 +825,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "epc901"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

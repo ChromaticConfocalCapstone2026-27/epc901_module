@@ -2510,7 +2510,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_IDC:IDC-Header_2x25_P2.54mm_Latch6.5mm_Vertical"
 			(at 91.44 87.63 0)
 			(hide yes)
 			(show_name no)
