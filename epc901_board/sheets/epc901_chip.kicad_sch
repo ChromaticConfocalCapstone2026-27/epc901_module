@@ -1823,6 +1823,12 @@
 		(uuid "45b0124d-6d27-43cf-b5f3-ed921642ca31")
 	)
 	(junction
+		(at 167.64 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b7cd05b-bce7-4bc0-9318-7fdf594ac0b0")
+	)
+	(junction
 		(at 182.88 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2282,6 +2288,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 109.22) (xy 167.64 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4913f4f5-78e7-495f-ad60-1a743ce481ee")
+	)
+	(wire
+		(pts
 			(xy 217.17 144.78) (xy 217.17 146.05)
 		)
 		(stroke
@@ -2302,6 +2318,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 106.68) (xy 184.15 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eb43372-1f2b-4bf4-84ec-d226a743c3b3")
+	)
+	(wire
+		(pts
 			(xy 62.23 41.91) (xy 59.69 41.91)
 		)
 		(stroke
@@ -2309,6 +2335,16 @@
 			(type default)
 		)
 		(uuid "4fd4ea22-da83-4fff-8be6-7e19cbfca561")
+	)
+	(wire
+		(pts
+			(xy 167.64 116.84) (xy 167.64 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51821cc1-c639-44e0-b551-68c1a41da0ad")
 	)
 	(wire
 		(pts
@@ -3122,23 +3158,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 106.68) (xy 184.15 106.68)
+			(xy 162.56 106.68) (xy 167.64 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ffb10108-e018-4bd9-a270-755bfdd88c3c")
-	)
-	(label "5V"
-		(at 257.81 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "11adaf9e-d5a3-43da-808c-19a0a29c7572")
 	)
 	(label "VDD_1V8"
 		(at 220.98 76.2 90)
@@ -3169,6 +3195,26 @@
 			(justify left bottom)
 		)
 		(uuid "7558b7dc-9ef7-4201-9030-1ab0c6eeaf42")
+	)
+	(label "5V_post_diode"
+		(at 212.09 77.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81a59237-79f8-4d3a-b3c1-a7620673bf32")
+	)
+	(label "5V_post_diode"
+		(at 257.81 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b730b2b-dade-48d2-b568-d76c46397d8a")
 	)
 	(label "5V"
 		(at 198.12 66.04 0)
@@ -3396,6 +3442,17 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
+		(at 167.64 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6aa631cc-8366-462f-98df-cd53120ecb94")
+	)
+	(hierarchical_label "GND"
+		(shape input)
 		(at 251.46 48.26 270)
 		(effects
 			(font
@@ -3484,7 +3541,7 @@
 	)
 	(hierarchical_label "DATA_RDY"
 		(shape input)
-		(at 182.88 106.68 180)
+		(at 162.56 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3549,7 +3606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 233.3752 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3628,7 +3685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 259.08 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -3710,7 +3767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 219.4052 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3792,7 +3849,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 272.7452 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3873,7 +3930,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "epc_901_board:SOT-23"
 			(at 208.28 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3954,7 +4011,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 60.6552 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4047,7 +4104,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 136.8552 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4300,7 +4357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 268.9352 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4382,7 +4439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 199.0852 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4553,7 +4610,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 150.8252 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4634,7 +4691,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "epc_901_board:SOT-23"
 			(at 191.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4716,7 +4773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.0552 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4955,7 +5012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 247.3452 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5113,7 +5170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 43.688 90)
 			(hide yes)
 			(show_name no)
@@ -5195,7 +5252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 185.1152 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5277,7 +5334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 258.7752 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5320,6 +5377,88 @@
 			(project "epc901_board"
 				(path "/d62e16ef-656c-4cb2-b8d3-ee5901296198/49552db3-3418-4226-902d-39a7632915e5"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 167.64 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dee2688e-f45d-490e-9331-e36c65e96d70")
+		(property "Reference" "R5"
+			(at 170.18 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 170.18 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 165.862 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 167.64 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff6277ef-f033-4974-8824-d8b859c8d9f5")
+		)
+		(pin "2"
+			(uuid "b14b1f79-7866-44e5-8bfe-b8254a312b0c")
+		)
+		(instances
+			(project "epc901_board"
+				(path "/d62e16ef-656c-4cb2-b8d3-ee5901296198/49552db3-3418-4226-902d-39a7632915e5"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5448,7 +5587,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.2952 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5529,7 +5668,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "epc_901_board:SOT-23"
 			(at 218.44 60.96 0)
 			(hide yes)
 			(show_name no)
